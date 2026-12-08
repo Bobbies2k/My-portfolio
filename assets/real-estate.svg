@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Modern home and property listing illustration</title>
+  <desc id="desc">A modern Ghanaian-inspired home framed by trees with a property search card in the foreground.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a88aff"/>
+      <stop offset="1" stop-color="#ef9fc6"/>
+    </linearGradient>
+    <linearGradient id="house" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff5e7"/>
+      <stop offset="1" stop-color="#dfd5d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="28" fill="url(#sky)"/>
+  <circle cx="768" cy="88" r="44" fill="#ffe1a0" opacity=".95"/>
+  <path d="M0 285c146-40 263-25 383 5s248 18 577-34v164H0Z" fill="#435a61"/>
+  <path d="M0 337c155-50 309-6 441 11s318 3 519-42v114H0Z" fill="#284a49"/>
+  <g fill="#20514e">
+    <circle cx="109" cy="182" r="53"/><circle cx="160" cy="208" r="42"/><circle cx="841" cy="188" r="62"/><circle cx="786" cy="220" r="43"/>
+  </g>
+  <g fill="#4a8c70" opacity=".8">
+    <circle cx="92" cy="174" r="29"/><circle cx="148" cy="193" r="24"/><circle cx="826" cy="169" r="36"/><circle cx="783" cy="207" r="24"/>
+  </g>
+  <path d="M284 202 480 91l196 111v153H284Z" fill="url(#house)"/>
+  <path d="m254 208 226-132 226 132-18 25-208-121-208 121Z" fill="#26394a"/>
+  <path d="M337 225h82v130h-82zM518 225h112v76H518z" fill="#78b8cf"/>
+  <path d="M350 238h56v54h-56zm181 0h86v50h-86z" fill="#bbecf2" opacity=".88"/>
+  <path d="M378 225v130m-41-65h82m99-40h112m-56-25v75" stroke="#f8f2e7" stroke-width="8"/>
+  <path d="M446 273h68v82h-68z" fill="#9a684b"/>
+  <circle cx="500" cy="315" r="4" fill="#f8d68e"/>
+  <path d="M267 355h425" stroke="#ece0cc" stroke-width="8" stroke-linecap="round"/>
+  <rect x="40" y="34" width="232" height="54" rx="16" fill="#fff" opacity=".94"/>
+  <circle cx="69" cy="61" r="13" fill="#8d75e9"/>
+  <path d="m62 61 7-6 7 6v8H62Z" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="94" y="67" fill="#26364a" font-family="Arial,sans-serif" font-size="18" font-weight="700">HOME FINDER</text>
+  <rect x="574" y="292" width="310" height="96" rx="18" fill="#fff" opacity=".96"/>
+  <text x="598" y="321" fill="#526273" font-family="Arial,sans-serif" font-size="12">FEATURED HOME · ACCRA</text>
+  <text x="598" y="348" fill="#203044" font-family="Arial,sans-serif" font-size="17" font-weight="700">A place to call yours</text>
+  <text x="598" y="371" fill="#795de0" font-family="Arial,sans-serif" font-size="14" font-weight="700">Explore properties  →</text>
+</svg>

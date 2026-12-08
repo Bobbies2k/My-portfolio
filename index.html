@@ -99,7 +99,7 @@
 
                 <article class="project-card" data-category="webapp">
                     <div class="project-image image-one">
-                        <span>01</span>
+                        <img src="assets/campus-waste.svg" alt="Illustrated campus clean-up reporting dashboard" loading="lazy">
                     </div>
 
                     <div class="project-content">
@@ -116,15 +116,13 @@
                             <span>Web App</span>
                         </div>
 
-                        <a href="#contact" class="project-link">
-                            Project details
-                        </a>
+                        <button class="project-link" type="button">View project details</button>
                     </div>
                 </article>
 
                 <article class="project-card" data-category="css">
                     <div class="project-image image-two">
-                        <span>02</span>
+                        <img src="assets/real-estate.svg" alt="Illustration of a modern home and property listing" loading="lazy">
                     </div>
 
                     <div class="project-content">
@@ -141,15 +139,13 @@
                             <span>Responsive</span>
                         </div>
 
-                        <a href="#contact" class="project-link">
-                            Project details
-                        </a>
+                        <button class="project-link" type="button">View project details</button>
                     </div>
                 </article>
 
                 <article class="project-card" data-category="javascript">
                     <div class="project-image image-three">
-                        <span>03</span>
+                        <img src="assets/portfolio-ui.svg" alt="Illustrated portfolio website and code editor" loading="lazy">
                     </div>
 
                     <div class="project-content">
@@ -166,9 +162,7 @@
                             <span>Forms</span>
                         </div>
 
-                        <a href="#contact" class="project-link">
-                            Project details
-                        </a>
+                        <button class="project-link" type="button">View project details</button>
                     </div>
                 </article>
 
@@ -316,8 +310,13 @@
             <h2>Contact Me</h2>
 
             <p class="section-description">
-                Have a question, idea or opportunity? Send me a message,or contact me 0261111665.
+                Have a question, idea or opportunity? Send me a message or contact me directly.
             </p>
+
+            <div class="contact-details">
+                <p><span>Phone</span> <a href="tel:0261111665">0261111665</a></p>
+                <p><span>Email</span> <a href="mailto:bobbie.sarfo.kojo@gmail.com">bobbie.sarfo.kojo@gmail.com</a></p>
+            </div>
 
             <form id="contact-form" class="contact-form" novalidate>
 
@@ -356,14 +355,24 @@
                 aria-live="polite"></p>
 
                 <p class="form-note">
-                    This demonstration form checks your details in the browser.
-                    It does not send or store messages.
+                    Submitting opens your email app with your message ready to send.
                 </p>
 
             </form>
         </section>
 
     </main>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">×</button>
+        <img class="dialog-image" id="dialog-image" src="" alt="">
+        <div class="dialog-content">
+            <p class="small-heading">PROJECT PREVIEW</p>
+            <h2 id="dialog-title"></h2>
+            <p id="dialog-description" class="section-description"></p>
+            <a href="#contact" id="dialog-contact" class="button primary-button">Ask me about this project</a>
+        </div>
+    </dialog>
 
     <!-- Footer -->
     <footer class="footer">

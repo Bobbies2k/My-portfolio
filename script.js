@@ -70,6 +70,42 @@ pageSections.forEach(function(section) {
     sectionObserver.observe(section);
 });
 
+// Show a larger preview and description for each project
+const projectDialog = document.getElementById("project-dialog");
+const dialogImage = document.getElementById("dialog-image");
+const dialogTitle = document.getElementById("dialog-title");
+const dialogDescription = document.getElementById("dialog-description");
+
+document.querySelectorAll(".project-link").forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const card = button.closest(".project-card");
+        const image = card.querySelector(".project-image img");
+
+        dialogImage.src = image.src;
+        dialogImage.alt = image.alt;
+        dialogTitle.textContent = card.querySelector("h3").textContent;
+        dialogDescription.textContent = card.querySelector(".project-content > p").textContent.trim();
+        projectDialog.showModal();
+
+    });
+});
+
+document.getElementById("dialog-close").addEventListener("click", function() {
+    projectDialog.close();
+});
+
+projectDialog.addEventListener("click", function(event) {
+    if (event.target === projectDialog) {
+        projectDialog.close();
+    }
+});
+
+document.getElementById("dialog-contact").addEventListener("click", function() {
+    projectDialog.close();
+});
+
 
 // Contact form validation
 const contactForm = document.getElementById("contact-form");
@@ -127,13 +163,17 @@ contactForm.addEventListener("submit", function(event) {
 
     }
 
-    // Show success only if every field is valid
+    // Open a prefilled email when every field is valid
     if (formIsValid) {
 
-        successMessage.textContent =
-            "Your form has been checked successfully!";
+        const subject = encodeURIComponent("Portfolio message from " + name);
+        const body = encodeURIComponent(
+            "Name: " + name + "\nEmail: " + email + "\n\n" + message
+        );
 
-        contactForm.reset();
+        successMessage.textContent = "Opening your email app with your message.";
+        window.location.href =
+            "mailto:bobbie.sarfo.kojo@gmail.com?subject=" + subject + "&body=" + body;
 
     }
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Campus clean-up dashboard illustration</title>
+  <desc id="desc">A dark web dashboard with a campus map, cleanup status cards and a green leaf emblem.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#173d4a"/>
+      <stop offset="1" stop-color="#172039"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#70f0c2"/>
+      <stop offset="1" stop-color="#38c9bc"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="28" fill="url(#bg)"/>
+  <rect x="28" y="28" width="180" height="364" rx="18" fill="#121a2b" opacity=".92"/>
+  <circle cx="66" cy="69" r="20" fill="url(#leaf)"/>
+  <path d="M58 77c1-14 8-20 19-23-1 12-6 21-19 23Zm1-1 12-12" fill="none" stroke="#123b3d" stroke-width="3" stroke-linecap="round"/>
+  <text x="96" y="75" fill="#effffb" font-family="Arial,sans-serif" font-size="18" font-weight="700">CLEAN CAMPUS</text>
+  <rect x="48" y="115" width="140" height="38" rx="10" fill="#24434b"/>
+  <circle cx="68" cy="134" r="5" fill="#70f0c2"/>
+  <text x="84" y="139" fill="#d9fff3" font-family="Arial,sans-serif" font-size="13">Overview</text>
+  <text x="64" y="188" fill="#99adbd" font-family="Arial,sans-serif" font-size="13">REPORTS</text>
+  <circle cx="68" cy="218" r="5" fill="#f3c76b"/>
+  <text x="84" y="223" fill="#d7e0e9" font-family="Arial,sans-serif" font-size="13">New report</text>
+  <circle cx="68" cy="255" r="5" fill="#73b7f4"/>
+  <text x="84" y="260" fill="#d7e0e9" font-family="Arial,sans-serif" font-size="13">My campus</text>
+  <rect x="238" y="30" width="690" height="62" rx="15" fill="#1e2b40"/>
+  <text x="270" y="69" fill="#f5fbff" font-family="Arial,sans-serif" font-size="22" font-weight="700">A cleaner campus starts here</text>
+  <circle cx="888" cy="61" r="17" fill="#2f5260"/>
+  <path d="M882 62c3-8 9-10 14-10-1 8-5 13-14 13m0 0 10-9" fill="none" stroke="#70f0c2" stroke-width="2" stroke-linecap="round"/>
+  <rect x="238" y="112" width="430" height="250" rx="18" fill="#1a2639"/>
+  <text x="264" y="147" fill="#ecf8ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Campus report map</text>
+  <path d="M270 180h365M270 216h365M270 252h365M270 288h365M310 168v165m55-165v165m55-165v165m55-165v165m55-165v165m55-165v165" stroke="#314154" stroke-width="1"/>
+  <path d="M283 305c40-48 59-32 84-68s50 3 82-30 52 21 91-25 52 5 84-23" fill="none" stroke="#58d6be" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <circle cx="369" cy="237" r="15" fill="#ffc76d"/><circle cx="369" cy="237" r="6" fill="#fff5d8"/>
+  <circle cx="536" cy="202" r="15" fill="#ff7c84"/><circle cx="536" cy="202" r="6" fill="#fff1ee"/>
+  <rect x="692" y="112" width="236" height="116" rx="18" fill="#1a2639"/>
+  <text x="716" y="146" fill="#a9bacb" font-family="Arial,sans-serif" font-size="13">Reports resolved</text>
+  <text x="716" y="194" fill="#f5fbff" font-family="Arial,sans-serif" font-size="40" font-weight="700">24</text>
+  <path d="M791 193c19-33 42-19 58-43s28-10 46-28" fill="none" stroke="#70f0c2" stroke-width="5" stroke-linecap="round"/>
+  <rect x="692" y="246" width="236" height="116" rx="18" fill="#1a2639"/>
+  <text x="716" y="280" fill="#a9bacb" font-family="Arial,sans-serif" font-size="13">Community impact</text>
+  <circle cx="748" cy="323" r="23" fill="#244d4c"/>
+  <path d="M738 328c2-15 11-22 23-25-1 13-7 23-23 25Zm1-1 15-15" fill="none" stroke="#70f0c2" stroke-width="3" stroke-linecap="round"/>
+  <text x="784" y="321" fill="#f5fbff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Good work!</text>
+  <text x="784" y="342" fill="#a9bacb" font-family="Arial,sans-serif" font-size="12">Keep it green</text>
+</svg>
